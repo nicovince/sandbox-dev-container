@@ -66,4 +66,4 @@ RUN curl -fsSL https://opencode.ai/v2/install | bash
 RUN mkdir -p ~/.local/share/opencode && \
     mkdir -p ~/.local/state/opencode
 
-CMD /bin/bash -l
+CMD ["/bin/bash", "-l"]

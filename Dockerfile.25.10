@@ -63,4 +63,4 @@ RUN wget ${NVIM_URL} && \
 # Download opencode
 RUN curl -fsSL https://opencode.ai/install | bash
 
-CMD /bin/bash -l
+CMD ["/bin/bash", "-l"]
